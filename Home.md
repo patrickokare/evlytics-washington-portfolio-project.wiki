@@ -113,10 +113,9 @@ Uses snapshot-based **Fact Table** and **Dimensions**:
 
 ## 🧠 Future Enhancements
 
-- [ ] Add support for Slowly Changing Dimensions (Type 2)  
 - [ ] Integrate charging station data  
 - [ ] Create a time-series forecast model for EV adoption  
-- [ ] Schedule orchestration using Databricks Jobs or Airflow  
+- [ ] Schedule orchestration using Airflow  
 - [ ] Deploy Power BI dashboards  
 - [ ] Implement alerting/data observability with great expectations
 
