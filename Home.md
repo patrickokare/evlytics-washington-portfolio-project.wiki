@@ -21,7 +21,7 @@ Core features include:
 
 - Data enrichment with lookup files (e.g., electric utilities, geolocation, legislative districts)  
 - Star Schema design with snapshot-based fact table  
-- Support for Slowly Changing Dimensions (SCD Type 1)  
+- Support for Slowly Changing Dimensions (SCD Type 1/2)  
 - Ready for BI/analytics integrations (Power BI, Dashboards)
 
 ---
